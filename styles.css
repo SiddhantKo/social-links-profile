@@ -1,0 +1,108 @@
+/*setting up the design system*/
+@font-face {
+    font-family: "Inter-Variable";
+    src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --grey-900: rgb(20, 20, 20);
+    --grey-800: rgb(31, 31, 31);
+    --grey-700: rgb(51, 51, 51);
+    --green: rgb(196, 248, 42);
+    --white: rgb(255, 255, 255);
+    
+}
+
+html, body {
+    background-color: var(--grey-900);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Inter-Variable";
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+.card {
+    background-color: var(--grey-800);
+    width: 384px;
+    row-gap: 24px;
+    padding: 40px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+img {
+    height: 88px;
+    width: 88px;
+    border-radius: 50%;
+}
+
+.name-location {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 4px;
+    height: fit-content;
+}
+
+h2 {
+    font-size: 24px;
+    color: var(--white);
+    font-weight: bold;
+}
+
+h5 {
+    font-weight: 700;
+
+}
+
+h5.bold {
+    color: var(--green);
+}
+
+h5.boldlinks {
+    color: var(--white);
+    font-weight: 700;
+}
+
+h5.bio {
+    color: var(--white);
+    font-weight: 400;
+    font-size: auto;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+}
+
+.button {
+    background-color: var(--grey-700);
+    width: 304px;
+    display: flex;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.button:hover {
+    background-color: var(--green);
+}
+
+.button:hover h5 {
+    color: var(--grey-900);
+}
+
+
+
